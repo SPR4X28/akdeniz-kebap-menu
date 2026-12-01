@@ -784,3 +784,6 @@ body[data-page="seite2"] .grid .card .card-sub{
 .tile .t-codes{display:block;margin-top:.8rem;font-size:2.2rem;vertical-align:baseline;line-height:1.2}
 .g-name .codes{font-size:.6em}
 .matrix th .th-codes{display:block;margin-top:.5rem;font-size:1.9rem;vertical-align:baseline;line-height:1.1;white-space:normal;color:var(--muted)}
+
+/* ---------- CMS-Vorschau: keine Einblend-Animationen bei jedem Tastendruck ---------- */
+.cms-preview *,.cms-preview *::before,.cms-preview *::after{animation:none!important;transition:none!important}

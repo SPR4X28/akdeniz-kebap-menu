@@ -462,6 +462,7 @@
   var board = document.getElementById("board");
   function render(DATA) {
     window.AKDENIZ_MENU = DATA;
+    board.innerHTML = "";
     var D = DATA[page];
     if (!D) return;
 
@@ -499,6 +500,18 @@
     if (D.menu) board.appendChild(buildMenuBar(D.menu));
     if (D.info) board.appendChild(buildInfoCard(D.info));
     board.appendChild(buildFoot(D.foot));
+  }
+
+  /* CMS-Vorschau (admin/preview.js): Daten kommen live per postMessage aus dem
+     Editor statt aus der JSON-Datei, und jede Änderung baut die Karte neu. */
+  if (/[?&]cms-preview\b/.test(location.search)) {
+    document.documentElement.classList.add("cms-preview");
+    window.addEventListener("message", function (e) {
+      if (e.origin !== location.origin || !e.data || e.data.type !== "akdeniz-preview") return;
+      try { render(e.data.data); } catch (err) { console.error("Vorschau-Fehler:", err); }
+    });
+    if (window.parent !== window) window.parent.postMessage({ type: "akdeniz-preview-ready" }, location.origin);
+    return;
   }
 
   fetch(document.body.dataset.source || "content/menu.json")
