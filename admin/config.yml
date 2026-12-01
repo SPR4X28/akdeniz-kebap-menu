@@ -32,7 +32,7 @@ collections:
                 fields:
                   - { label: "Titel", name: "title", widget: string }
                   - { label: "Titel-Bild (optional, ersetzt Text)", name: "titleImage", widget: image, required: false }
-                  - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. 8,9,a,c,f)", name: "codes", widget: string, required: false, hint: "Nummern = Zusatzstoffe, Buchstaben = Allergene, mit Komma getrennt. Wird klein hinter dem Namen angezeigt; Legende steht unten auf Seite 2." }
+                  - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. 8,9,a,c,f)", spalte: "Kennz.", name: "codes", widget: string, required: false, hint: "Nummern = Zusatzstoffe, Buchstaben = Allergene, mit Komma getrennt. Wird klein hinter dem Namen angezeigt; Legende steht unten auf Seite 2." }
                   - { label: "Untertitel", name: "subtitle", widget: string, required: false }
                   - { label: "Handschrift-Notiz (Zeilenumbruch mit \\n)", name: "note", widget: string, required: false }
                   - { label: "Produktfoto (optional, wenn noch keins vorliegt leer lassen)", name: "image", widget: image, required: false }
@@ -42,36 +42,39 @@ collections:
                   - { label: "Kennzeichnung Fleisch-Mix (Preiszeilen)", name: "codesMix", widget: string, required: false, hint: "Steht klein unter dem Spaltenkopf. Nummern = Zusatzstoffe, Buchstaben = Allergene, mit Komma getrennt." }
                   - label: "Preiszeilen (Döner/Dürüm/Rollo-Stil)"
                     name: "rows"
-                    widget: list
+                    widget: tabelle
+                    label_singular: "Preiszeile"
                     required: false
                     summary: "{{label}} – {{sub}}"
                     fields:
-                      - { label: "Größe (M/L/XL)", name: "label", widget: string }
+                      - { label: "Größe (M/L/XL)", spalte: "Größe", name: "label", widget: string }
                       - { label: "Gewicht", name: "sub", widget: string, required: false }
-                      - { label: "Preis Hähnchen", name: "haehnchen", widget: string }
-                      - { label: "Preis Premium Beef", name: "steak", widget: string }
-                      - { label: "Preis Fleisch-Mix", name: "mix", widget: string }
+                      - { label: "Preis Hähnchen", spalte: "Hähnchen", name: "haehnchen", widget: string }
+                      - { label: "Preis Premium Beef", spalte: "Premium Beef", name: "steak", widget: string }
+                      - { label: "Preis Fleisch-Mix", spalte: "Fleisch-Mix", name: "mix", widget: string }
                   - { label: "Portionshinweis (Box)", name: "portion", widget: string, required: false }
                   - label: "Preis-Kacheln (z.B. Box, Türkische Pizza)"
                     name: "tiles"
-                    widget: list
+                    widget: tabelle
+                    label_singular: "Kachel"
                     required: false
                     summary: "{{label}} – {{price}}"
                     fields:
-                      - { label: "Bezeichnung", name: "label", widget: string }
+                      - { label: "Bezeichnung", name: "label", widget: string, breite: 2 }
                       - { label: "Preis", name: "price", widget: string }
-                      - { label: "Ist Fleisch-Mix? (alte Box-Kacheln)", name: "mix", widget: boolean, required: false, default: false }
-                      - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. 8,9,a,c,f)", name: "codes", widget: string, required: false, hint: "Nummern = Zusatzstoffe, Buchstaben = Allergene, mit Komma getrennt. Wird klein hinter dem Namen angezeigt; Legende steht unten auf Seite 2." }
-                      - { label: "Farbe (optional, überschreibt Fleisch-Mix)", name: "kind", widget: select, required: false, options: ["haehnchen", "steak", "is-mix", "salad", "plain"] }
+                      - { label: "Ist Fleisch-Mix? (alte Box-Kacheln)", spalte: "Mix", name: "mix", widget: boolean, required: false, default: false }
+                      - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. 8,9,a,c,f)", spalte: "Kennz.", name: "codes", widget: string, required: false, hint: "Nummern = Zusatzstoffe, Buchstaben = Allergene, mit Komma getrennt. Wird klein hinter dem Namen angezeigt; Legende steht unten auf Seite 2." }
+                      - { label: "Farbe (optional, überschreibt Fleisch-Mix)", spalte: "Farbe", name: "kind", widget: select, breite: 2, required: false, options: [{ label: "Hähnchen (orange)", value: "haehnchen" }, { label: "Premium Beef (braun)", value: "steak" }, { label: "Fleisch-Mix (petrol)", value: "is-mix" }, { label: "Salat (grün)", value: "salad" }, { label: "Neutral (gold)", value: "plain" }] }
                   - label: "Positionen (einfache Liste ohne Größen/Foto, z.B. Lahmacun)"
                     name: "list"
-                    widget: list
+                    widget: tabelle
+                    label_singular: "Position"
                     required: false
                     summary: "{{name}} – {{price}}"
                     fields:
-                      - { label: "Name", name: "name", widget: string }
+                      - { label: "Name", name: "name", widget: string, breite: 3 }
                       - { label: "Preis", name: "price", widget: string }
-                      - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. 8,9,a,c,f)", name: "codes", widget: string, required: false, hint: "Nummern = Zusatzstoffe, Buchstaben = Allergene, mit Komma getrennt. Wird klein hinter dem Namen angezeigt; Legende steht unten auf Seite 2." }
+                      - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. 8,9,a,c,f)", spalte: "Kennz.", name: "codes", widget: string, required: false, hint: "Nummern = Zusatzstoffe, Buchstaben = Allergene, mit Komma getrennt. Wird klein hinter dem Namen angezeigt; Legende steht unten auf Seite 2." }
               - label: "Menü-Balken (Spar-Angebot)"
                 name: "menu"
                 widget: object
@@ -81,10 +84,11 @@ collections:
                   - { label: "Text", name: "text", widget: text }
                   - label: "Angebote"
                     name: "offers"
-                    widget: list
+                    widget: tabelle
+                    label_singular: "Angebot"
                     summary: "{{label}} – {{price}}"
                     fields:
-                      - { label: "Icon", name: "icon", widget: select, options: ["cola", "ayran"] }
+                      - { label: "Icon", name: "icon", widget: select, options: [{ label: "Cola", value: "cola" }, { label: "Ayran", value: "ayran" }] }
                       - { label: "Label", name: "label", widget: string }
                       - { label: "Preis", name: "price", widget: string }
               - { label: "Fußzeile", name: "foot", widget: list, field: { label: "Zeile", name: "line", widget: string } }
@@ -103,45 +107,49 @@ collections:
                   - { label: "Farbe der Überschrift", name: "color", widget: select, required: false, default: "orange", options: ["orange", "gruen", "gold", "braun", "petrol"], hint: "Farbe des Sticker-Schilds hinter dem Titel." }
                   - label: "Positionen (einfache Liste)"
                     name: "list"
-                    widget: list
+                    widget: tabelle
+                    label_singular: "Position"
                     required: false
                     summary: "{{name}} – {{price}}"
                     fields:
-                      - { label: "Name", name: "name", widget: string }
+                      - { label: "Name", name: "name", widget: string, breite: 3 }
                       - { label: "Preis", name: "price", widget: string }
-                      - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. 8,9,a,c,f)", name: "codes", widget: string, required: false, hint: "Nummern = Zusatzstoffe, Buchstaben = Allergene, mit Komma getrennt. Wird klein hinter dem Namen angezeigt; Legende steht unten auf Seite 2." }
-                      - { label: "Mini-Bild (optional, links vom Namen)", name: "image", widget: image, required: false }
+                      - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. 8,9,a,c,f)", spalte: "Kennz.", name: "codes", widget: string, required: false, hint: "Nummern = Zusatzstoffe, Buchstaben = Allergene, mit Komma getrennt. Wird klein hinter dem Namen angezeigt; Legende steht unten auf Seite 2." }
+                      - { label: "Mini-Bild (optional, links vom Namen)", spalte: "Mini-Bild", name: "image", widget: image, required: false }
                   - label: "Bilder-Reihe unter der Liste (z.B. Soßen bei Extras & Beilagen, bis zu 5)"
                     name: "sauces"
-                    widget: list
+                    widget: tabelle
+                    label_singular: "Bild"
                     required: false
                     summary: "{{name}}"
                     fields:
-                      - { label: "Name (steht unter dem Bild)", name: "name", widget: string, required: false }
-                      - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. c,f)", name: "codes", widget: string, required: false }
-                      - { label: "Bild (leer lassen = Platzhalter)", name: "image", widget: image, required: false, hint: "Am besten ein freigestelltes Foto (PNG ohne Hintergrund)." }
+                      - { label: "Name (steht unter dem Bild)", spalte: "Name", name: "name", breite: 2, widget: string, required: false }
+                      - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. c,f)", spalte: "Kennz.", name: "codes", widget: string, required: false }
+                      - { label: "Bild (leer lassen = Platzhalter)", spalte: "Bild", name: "image", widget: image, required: false, hint: "Am besten ein freigestelltes Foto (PNG ohne Hintergrund)." }
                   - label: "Preis-Kacheln (statt Liste, z.B. Pizza)"
                     name: "tiles"
-                    widget: list
+                    widget: tabelle
+                    label_singular: "Kachel"
                     required: false
                     summary: "{{label}} – {{price}}"
                     fields:
-                      - { label: "Bezeichnung", name: "label", widget: string }
+                      - { label: "Bezeichnung", name: "label", widget: string, breite: 2 }
                       - { label: "Preis", name: "price", widget: string }
-                      - { label: "Ist Fleisch-Mix? (alte Box-Kacheln)", name: "mix", widget: boolean, required: false, default: false }
-                      - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. 8,9,a,c,f)", name: "codes", widget: string, required: false, hint: "Nummern = Zusatzstoffe, Buchstaben = Allergene, mit Komma getrennt. Wird klein hinter dem Namen angezeigt; Legende steht unten auf Seite 2." }
-                      - { label: "Farbe", name: "kind", widget: select, required: false, options: ["haehnchen", "steak", "is-mix", "salad", "plain"] }
+                      - { label: "Ist Fleisch-Mix? (alte Box-Kacheln)", spalte: "Mix", name: "mix", widget: boolean, required: false, default: false }
+                      - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. 8,9,a,c,f)", spalte: "Kennz.", name: "codes", widget: string, required: false, hint: "Nummern = Zusatzstoffe, Buchstaben = Allergene, mit Komma getrennt. Wird klein hinter dem Namen angezeigt; Legende steht unten auf Seite 2." }
+                      - { label: "Farbe", name: "kind", widget: select, breite: 2, required: false, options: [{ label: "Hähnchen (orange)", value: "haehnchen" }, { label: "Premium Beef (braun)", value: "steak" }, { label: "Fleisch-Mix (petrol)", value: "is-mix" }, { label: "Salat (grün)", value: "salad" }, { label: "Neutral (gold)", value: "plain" }] }
                   - label: "Produkt-Raster mit Bildern (statt Liste, z.B. Falafel & Halloumi, Pizzen)"
                     name: "gallery"
-                    widget: list
+                    widget: tabelle
+                    label_singular: "Produkt"
                     required: false
                     summary: "{{name}} – {{price}}"
                     fields:
-                      - { label: "Name", name: "name", widget: string }
+                      - { label: "Name", name: "name", widget: string, breite: 3 }
                       - { label: "Preis", name: "price", widget: string }
-                      - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. 8,9,a,c,f)", name: "codes", widget: string, required: false, hint: "Nummern = Zusatzstoffe, Buchstaben = Allergene, mit Komma getrennt. Wird klein hinter dem Namen angezeigt; Legende steht unten auf Seite 2." }
-                      - { label: "Bild (über dem Namen, freigestellt am besten)", name: "image", widget: image, required: false }
-                      - { label: "Farbe (optional)", name: "kind", widget: select, required: false, options: ["haehnchen", "steak", "is-mix", "salad", "plain"] }
+                      - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. 8,9,a,c,f)", spalte: "Kennz.", name: "codes", widget: string, required: false, hint: "Nummern = Zusatzstoffe, Buchstaben = Allergene, mit Komma getrennt. Wird klein hinter dem Namen angezeigt; Legende steht unten auf Seite 2." }
+                      - { label: "Bild (über dem Namen, freigestellt am besten)", spalte: "Bild", name: "image", widget: image, required: false }
+                      - { label: "Farbe (optional)", spalte: "Farbe", name: "kind", widget: select, breite: 2, required: false, options: [{ label: "Hähnchen (orange)", value: "haehnchen" }, { label: "Premium Beef (braun)", value: "steak" }, { label: "Fleisch-Mix (petrol)", value: "is-mix" }, { label: "Salat (grün)", value: "salad" }, { label: "Neutral (gold)", value: "plain" }] }
               - label: "Mittagskarte (Angebots-Spalte rechts, z.B. 12–15 Uhr)"
                 name: "lunch"
                 widget: object
@@ -154,17 +162,18 @@ collections:
                   - { label: "Hinweis unter der Uhrzeit (optional)", name: "note", widget: string, required: false }
                   - label: "Angebote (3 Produkte)"
                     name: "items"
-                    widget: list
+                    widget: tabelle
+                    label_singular: "Angebot"
                     min: 1
                     max: 3
                     summary: "{{name}} – {{offerPrice}}"
                     fields:
-                      - { label: "Produktname", name: "name", widget: string }
-                      - { label: "Kurzbeschreibung (optional)", name: "desc", widget: string, required: false }
-                      - { label: "Produktfoto", name: "image", widget: image, required: false, hint: "Foto hochladen oder aus der Mediathek wählen. Am besten freigestellt (PNG ohne Hintergrund). Leer lassen = Platzhalter." }
-                      - { label: "Normaler Preis (wird durchgestrichen)", name: "price", widget: string, required: false, hint: "z.B. 9,50 €" }
+                      - { label: "Produktname", name: "name", breite: 2, widget: string }
+                      - { label: "Kurzbeschreibung (optional)", spalte: "Beschreibung", name: "desc", breite: 2, widget: string, required: false }
+                      - { label: "Produktfoto", spalte: "Foto", name: "image", widget: image, required: false, hint: "Foto hochladen oder aus der Mediathek wählen. Am besten freigestellt (PNG ohne Hintergrund). Leer lassen = Platzhalter." }
+                      - { label: "Normaler Preis (wird durchgestrichen)", spalte: "Normalpreis", name: "price", widget: string, required: false, hint: "z.B. 9,50 €" }
                       - { label: "Angebotspreis", name: "offerPrice", widget: string, hint: "z.B. 7,90 €" }
-                      - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. 8,9,a,c,f)", name: "codes", widget: string, required: false, hint: "Nummern = Zusatzstoffe, Buchstaben = Allergene, mit Komma getrennt. Wird klein hinter dem Namen angezeigt; Legende steht unten auf Seite 2." }
+                      - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. 8,9,a,c,f)", spalte: "Kennz.", name: "codes", widget: string, required: false, hint: "Nummern = Zusatzstoffe, Buchstaben = Allergene, mit Komma getrennt. Wird klein hinter dem Namen angezeigt; Legende steht unten auf Seite 2." }
               - label: "Zusatzstoffe & Allergene (eigene Kachel unten auf Seite 2)"
                 name: "info"
                 widget: object
@@ -173,20 +182,22 @@ collections:
                   - { label: "Titel der Kachel", name: "title", widget: string, required: false }
                   - label: "Zusatzstoffe (nummeriert)"
                     name: "additives"
-                    widget: list
+                    widget: tabelle
+                    label_singular: "Zusatzstoff"
                     required: false
                     summary: "{{n}} – {{text}}"
                     fields:
                       - { label: "Nummer", name: "n", widget: string }
-                      - { label: "Text", name: "text", widget: string }
+                      - { label: "Text", name: "text", widget: string, breite: 5 }
                   - label: "Allergene (Buchstaben a–n)"
                     name: "allergens"
-                    widget: list
+                    widget: tabelle
+                    label_singular: "Allergen"
                     required: false
                     summary: "{{n}} – {{text}}"
                     fields:
                       - { label: "Buchstabe", name: "n", widget: string }
-                      - { label: "Text", name: "text", widget: string }
+                      - { label: "Text", name: "text", widget: string, breite: 5 }
               - { label: "Fußzeile", name: "foot", widget: list, field: { label: "Zeile", name: "line", widget: string } }
 
   - name: "findorff"
