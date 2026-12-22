@@ -788,3 +788,12 @@ body[data-page="seite2"] .grid .card .card-sub{
 
 /* ---------- CMS-Vorschau: keine Einblend-Animationen bei jedem Tastendruck ---------- */
 .cms-preview *,.cms-preview *::before,.cms-preview *::after{animation:none!important;transition:none!important}
+
+/* Korrektur 22.12.2026: Türkische Pizza – Titel läuft nicht mehr in die Preis-Kacheln;
+   Döner Teller – Foto größer (mehr Platz für die linke Spalte, Tabelle etwas kompakter) */
+body[data-layout="six"] .card:nth-child(6) .card-title-img{height:10.8rem}
+body[data-layout="six"] .card:nth-child(6) .card-head--image{left:0}
+body[data-layout="six"] .card:nth-child(4) .card-main{flex:0 0 45.5%}
+body[data-layout="six"] .card:nth-child(4) .food{width:112%;height:112%;bottom:6%}
+body[data-layout="six"] .card:nth-child(4) .matrix td,
+body[data-layout="six"] .card:nth-child(4) .matrix td.c-size b{font-size:3.5rem}
