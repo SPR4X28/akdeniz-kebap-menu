@@ -150,15 +150,15 @@ collections:
                       - { label: "Kennzeichnung (Zusatzstoffe/Allergene, z.B. 8,9,a,c,f)", spalte: "Kennz.", name: "codes", widget: string, required: false, hint: "Nummern = Zusatzstoffe, Buchstaben = Allergene, mit Komma getrennt. Wird klein hinter dem Namen angezeigt; Legende steht unten auf Seite 2." }
                       - { label: "Bild (über dem Namen, freigestellt am besten)", spalte: "Bild", name: "image", widget: image, required: false }
                       - { label: "Farbe (optional)", spalte: "Farbe", name: "kind", widget: select, breite: 2, required: false, options: [{ label: "Hähnchen (orange)", value: "haehnchen" }, { label: "Premium Beef (braun)", value: "steak" }, { label: "Fleisch-Mix (petrol)", value: "is-mix" }, { label: "Salat (grün)", value: "salad" }, { label: "Neutral (gold)", value: "plain" }] }
-              - label: "Mittagskarte (Angebots-Spalte rechts, z.B. 12–15 Uhr)"
+              - label: "Angebot des Monats (Angebots-Spalte links auf Seite 2)"
                 name: "lunch"
                 widget: object
                 required: false
                 collapsed: false
                 fields:
-                  - { label: "Mittagskarte anzeigen", name: "show", widget: boolean, default: true, hint: "Ausschalten, um die Spalte vorübergehend auszublenden." }
-                  - { label: "Überschrift", name: "title", widget: string, default: "Mittagskarte" }
-                  - { label: "Uhrzeit", name: "time", widget: string, default: "12–15 Uhr" }
+                  - { label: "Angebot anzeigen", name: "show", widget: boolean, default: true, hint: "Ausschalten, um die Spalte vorübergehend auszublenden." }
+                  - { label: "Überschrift", name: "title", widget: string, default: "Angebot des Monats" }
+                  - { label: "Uhrzeit (optional, leer = keine Anzeige)", name: "time", widget: string, required: false }
                   - { label: "Hinweis unter der Uhrzeit (optional)", name: "note", widget: string, required: false }
                   - label: "Angebote (3 Produkte)"
                     name: "items"

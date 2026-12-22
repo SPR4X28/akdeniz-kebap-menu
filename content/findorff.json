@@ -9,58 +9,58 @@
       {
         "title": "Döner Pita",
         "titleImage": "../img/doener-title.png",
-        "subtitle": "Knusprig. Saftig. Echt Akdeniz.",
+        "subtitle": "Knuspriges Pitabrot, gefüllt mit saftigem Fleisch, frischem Salat und hausgemachter Sauce.",
         "note": "Immer eine\ngute Wahl!",
         "image": "../img/doener-cut.png",
         "head": "Größe",
         "rows": [
-          { "label": "M", "sub": "130 g", "haehnchen": "7,90 €", "steak": "10,90 €", "mix": "9,50 €" },
+          { "label": "M", "sub": "130 g", "haehnchen": "7,90 €", "steak": "11,00 €", "mix": "9,50 €" },
           { "label": "L", "sub": "180 g", "haehnchen": "9,90 €", "steak": "13,50 €", "mix": "11,90 €" },
           { "label": "XL", "sub": "230 g", "haehnchen": "11,50 €", "steak": "15,50 €", "mix": "13,50 €" }
         ],
         "codesHaehnchen": "8,9,11,12,a,c,f,j",
-        "codesSteak": "a,f",
+        "codesSteak": "f",
         "codesMix": "8,9,11,12,a,c,f,j"
       },
       {
         "title": "Dürüm",
         "titleImage": "../img/dueruem-title.png",
-        "subtitle": "Gerollt. Voller Geschmack.",
+        "subtitle": "Frisch gerolltes Yufka-Fladenbrot mit saftigem Fleisch, frischem Salat und hausgemachter Sauce.",
         "note": "Mehr Geschmack\nzum Mitnehmen!",
         "image": "../img/dueruem-cut.png",
         "head": "Größe",
         "rows": [
-          { "label": "M", "sub": "160 g", "haehnchen": "9,50 €", "steak": "12,50 €", "mix": "11,00 €" },
-          { "label": "L", "sub": "200 g", "haehnchen": "11,50 €", "steak": "14,90 €", "mix": "13,50 €" },
-          { "label": "XL", "sub": "250 g", "haehnchen": "13,00 €", "steak": "16,90 €", "mix": "14,90 €" }
+          { "label": "M", "sub": "160 g", "haehnchen": "9,90 €", "steak": "12,50 €", "mix": "11,50 €" },
+          { "label": "L", "sub": "200 g", "haehnchen": "12,90 €", "steak": "14,90 €", "mix": "13,90 €" },
+          { "label": "XL", "sub": "250 g", "haehnchen": "13,50 €", "steak": "16,90 €", "mix": "15,50 €" }
         ],
         "codesHaehnchen": "8,9,11,12,a,c,f,j",
-        "codesSteak": "a,f",
+        "codesSteak": "f",
         "codesMix": "8,9,11,12,a,c,f,j"
       },
       {
         "title": "Box",
         "titleImage": "../img/box-title.png",
-        "subtitle": "Praktisch. Zum Löffeln.",
+        "subtitle": "Fleisch vom Spieß mit knusprigen Pommes oder Reis, frischem Salat und hausgemachter Sauce.",
         "note": "Perfekt für\nzwischendurch!",
         "image": "../img/box-cut.png",
         "portion": "Nur Größe M · 130 g",
         "tiles": [
-          { "label": "Hähnchen", "price": "7,90 €", "codes": "8,9,11,12,a,c,f,j" },
-          { "label": "Premium Beef", "price": "10,90 €", "codes": "f" },
-          { "label": "Fleisch-Mix", "price": "9,50 €", "mix": true, "codes": "8,9,11,12,a,c,f,j" }
+          { "label": "Hähnchen", "price": "9,90 €", "codes": "8,9,11,12,a,c,f,j" },
+          { "label": "Premium Beef", "price": "12,00 €", "codes": "f" },
+          { "label": "Fleisch-Mix", "price": "11,00 €", "mix": true, "codes": "8,9,11,12,a,c,f,j" }
         ]
       },
       {
         "title": "Teller",
         "titleImage": "../img/teller-title.png",
-        "subtitle": "Angerichtet. Richtig satt.",
+        "subtitle": "Fleisch vom Spieß mit Pommes oder Reis, frischem Salat und hausgemachter Sauce.",
         "note": "Genuss auf\ndem Teller!",
         "image": "../img/teller-cut.png",
         "head": "Größe",
         "rows": [
-          { "label": "M", "sub": "200 g", "haehnchen": "13,50 €", "steak": "15,90 €", "mix": "14,90 €" },
-          { "label": "L", "sub": "250 g", "haehnchen": "15,50 €", "steak": "18,90 €", "mix": "17,50 €" }
+          { "label": "M", "sub": "210 g", "haehnchen": "13,50 €", "steak": "16,50 €", "mix": "15,00 €" },
+          { "label": "XL", "sub": "260 g", "haehnchen": "15,50 €", "steak": "19,00 €", "mix": "17,50 €" }
         ],
         "codesHaehnchen": "8,9,11,12,a,c,f,j",
         "codesSteak": "f",
@@ -68,41 +68,33 @@
       },
       {
         "title": "Rollo",
-        "subtitle": "Gerollt. Aus dem Ofen gebacken.",
+        "subtitle": "Im Ofen knusprig gebackenes Yufka-Fladenbrot mit Fleisch, frischem Salat und hausgemachter Sauce.",
         "note": "Frisch aus\ndem Ofen!",
         "titleImage": "../img/rollo-title.png",
         "image": "../img/rollo-cut.png",
         "head": "Größe",
         "rows": [
-          { "label": "M", "sub": "180 g", "haehnchen": "12,00 €", "steak": "14,00 €", "mix": "13,00 €" },
-          { "label": "L", "sub": "220 g", "haehnchen": "15,00 €", "steak": "17,00 €", "mix": "16,00 €" }
+          { "label": "M", "sub": "160 g", "haehnchen": "~10,50 €", "steak": "13,50 €", "mix": "12,00 €" },
+          { "label": "L", "sub": "200 g", "haehnchen": "~13,50 €", "steak": "15,90 €", "mix": "14,90 €" },
+          { "label": "XL", "sub": "250 g", "haehnchen": "~14,50 €", "steak": "17,90 €", "mix": "16,50 €" }
         ],
         "codesHaehnchen": "8,9,11,12,a,c,f,j",
-        "codesSteak": "a,f",
+        "codesSteak": "f",
         "codesMix": "8,9,11,12,a,c,f,j"
       },
       {
         "title": "Türkische Pizza",
-        "subtitle": "Lahmacun",
+        "subtitle": "Dünn ausgerollter Hefeteig mit würziger Hackfleisch-Gemüse-Mischung, knusprig im Ofen gebacken.",
         "note": "Täglich frisch\ngebacken!",
         "titleImage": "../img/pizza-title.png",
         "image": "../img/pizza-cut.png",
         "tiles": [
           { "label": "Ohne Beilage", "price": "4,50 €", "kind": "plain", "codes": "a" },
-          { "label": "Mit Salat & Sauce", "price": "7,90 €", "kind": "salad", "codes": "a" },
-          { "label": "Mit Fleisch, Salat & Sauce", "price": "12,50 €", "kind": "steak", "codes": "8,9,11,12,a,c,f,j" },
-          { "label": "Mit Fleisch-Mix, Salat & Sauce", "price": "14,00 €", "kind": "is-mix", "codes": "8,9,11,12,a,c,f,j" }
+          { "label": "Mit Salat & Sauce", "price": "8,00 €", "kind": "salad", "codes": "a" },
+          { "label": "Mit Fleisch, Salat & Sauce", "price": "12,50 €", "kind": "steak", "codes": "8,9,11,12,a,c,f,j" }
         ]
       }
     ],
-    "menu": {
-      "title": "Mach's zum Menü",
-      "text": "Unser Spar-Tipp für Döner Pita, Dürüm, Türkische Pizza und Rollo.",
-      "offers": [
-        { "icon": "cola", "label": "+ Pommes & Softdrink 0,33 l", "price": "+ 5,50 €" },
-        { "icon": "ayran", "label": "+ Pommes & Wasser / Ayran", "price": "+ 4,90 €" }
-      ]
-    },
     "foot": [
       "Alle Gerichte frisch zubereitet · Hähnchen, Premium Beef oder Fleisch-Mix zur Wahl · Zusatzstoffe & Allergene: Legende auf Seite 2",
       "Alle Preise in Euro, inkl. MwSt."
@@ -145,10 +137,12 @@
       {
         "title": "Falafel & Halloumi",
         "color": "gold",
+        "subtitle": "Goldbraun frittierte Falafel oder knuspriger Halloumi mit frischem Salat und hausgemachter Sauce.",
         "list": [
-          { "name": "Falafel o. Halloumi Pita", "price": "7,90 €", "codes": "a,f" },
-          { "name": "Dürüm Falafel o. Halloumi", "price": "8,90 €", "codes": "a,f" },
-          { "name": "Falafel o. Halloumi Box", "price": "8,90 €", "codes": "a,f" },
+          { "name": "Falafel o. Halloumi Pita", "price": "8,50 €", "codes": "a,f" },
+          { "name": "Falafel o. Halloumi Box", "price": "9,00 €", "codes": "a,f" },
+          { "name": "Dürüm Falafel o. Halloumi", "price": "9,50 €", "codes": "a,f" },
+          { "name": "Rollo Falafel o. Halloumi", "price": "10,50 €", "codes": "a,f" },
           { "name": "Falafel o. Halloumi Teller", "price": "11,90 €", "codes": "a,f" }
         ]
       },
@@ -158,10 +152,10 @@
         "subtitle": "Für den Extra Hunger",
         "list": [
           { "name": "Pommes", "price": "3,50 €" },
-          { "name": "Reis", "price": "3,50 €" },
-          { "name": "Sauce (Extra)", "price": "2,00 €" },
+          { "name": "Gewürzreis", "price": "4,00 €" },
           { "name": "Ketchup / Mayo", "price": "0,50 €", "codes": "1,c,k" },
-          { "name": "Brot", "price": "1,00 €", "codes": "a" }
+          { "name": "Brot", "price": "1,00 €", "codes": "a" },
+          { "name": "Sauce (Extra)", "price": "2,00 €" }
         ],
         "sauces": [
           { "name": "Kräuter", "image": "../img/sauce-kraeuter.png", "codes": "c,f" },
@@ -176,7 +170,7 @@
         "color": "petrol",
         "subtitle": "Eiskalt serviert",
         "list": [
-          { "name": "Softdrink 0,33 l", "price": "3,50 €", "codes": "4,6,7,11,12" },
+          { "name": "Softdrinks 0,33 l (Cola, Fanta, Fritz, Field No. 7)", "price": "3,50 €", "codes": "4,6,7,11,12" },
           { "name": "Wasser 0,5 l", "price": "2,50 €" },
           { "name": "Ayran 0,25 l", "price": "2,50 €", "codes": "f" }
         ]
@@ -184,13 +178,12 @@
     ],
     "lunch": {
       "show": true,
-      "title": "Mittagskarte",
-      "time": "12–15 Uhr",
+      "title": "Angebot des Monats",
       "note": "Jeden Monat neue Angebote",
       "items": [
         { "name": "Döner Pita", "desc": "Vegetarisch / Hähnchen / Premium Beef", "image": "../img/doener-cut.png", "price": "7,90 €", "offerPrice": "6,50 €", "codes": "8,9,11,12,a,c,f,j" },
-        { "name": "Dürüm", "desc": "Vegetarisch / Hähnchen / Premium Beef", "image": "../img/dueruem-cut.png", "price": "9,50 €", "offerPrice": "7,90 €", "codes": "8,9,11,12,a,c,f,j" },
-        { "name": "Döner Box", "desc": "Vegetarisch / Hähnchen / Premium Beef", "image": "../img/box-cut.png", "price": "7,90 €", "offerPrice": "6,50 €", "codes": "8,9,11,12,a,c,f,j" }
+        { "name": "Dürüm", "desc": "Vegetarisch / Hähnchen / Premium Beef", "image": "../img/dueruem-cut.png", "price": "9,90 €", "offerPrice": "7,90 €", "codes": "8,9,11,12,a,c,f,j" },
+        { "name": "Döner Box", "desc": "Vegetarisch / Hähnchen / Premium Beef", "image": "../img/box-cut.png", "price": "9,90 €", "offerPrice": "6,50 €", "codes": "8,9,11,12,a,c,f,j" }
       ]
     },
     "info": {
