@@ -1,42 +1,82 @@
 {
   "brand": {
     "logo": "../logo.png",
-    "tagline": ["Frisch", "Hausgemacht", "Einfach lecker"],
+    "tagline": [
+      "Frisch",
+      "Hausgemacht",
+      "Einfach lecker"
+    ],
     "badge": "Einzigartiger Geschmack\nGARANTIERT!"
   },
   "seite1": {
     "cards": [
       {
-        "title": "Döner Pita",
-        "titleImage": "../img/doener-title.png",
-        "subtitle": "Knuspriges Pitabrot, gefüllt mit saftigem Fleisch, frischem Salat und hausgemachter Sauce.",
-        "note": "Immer eine\ngute Wahl!",
-        "image": "../img/doener-cut.png",
         "head": "Größe",
+        "titleImage": "../img/doener-title.png",
+        "codesSteak": "f",
+        "note": "Immer eine\ngute Wahl!",
+        "codesMix": "8,9,11,12,a,c,f,j",
+        "subtitle": "Knuspriges Pitabrot, gefüllt mit saftigem Fleisch, frischem Salat und hausgemachter Sauce.",
+        "title": "Döner Pita",
         "rows": [
-          { "label": "M", "sub": "130 g", "haehnchen": "7,90 €", "steak": "11,00 €", "mix": "9,50 €" },
-          { "label": "L", "sub": "180 g", "haehnchen": "9,90 €", "steak": "13,50 €", "mix": "11,90 €" },
-          { "label": "XL", "sub": "230 g", "haehnchen": "11,50 €", "steak": "15,50 €", "mix": "13,50 €" }
+          {
+            "label": "M",
+            "sub": "130 g",
+            "haehnchen": "7,90 €",
+            "steak": "11,00 €",
+            "mix": "9,50 €"
+          },
+          {
+            "label": "L",
+            "sub": "180 g",
+            "haehnchen": "9,90 €",
+            "steak": "13,50 €",
+            "mix": "11,90 €"
+          },
+          {
+            "label": "XL",
+            "sub": "230 g",
+            "haehnchen": "11,50 €",
+            "steak": "15,50 €",
+            "mix": "13,50 €"
+          }
         ],
         "codesHaehnchen": "8,9,11,12,a,c,f,j",
-        "codesSteak": "f",
-        "codesMix": "8,9,11,12,a,c,f,j"
+        "image": "../img/doener-cut.png"
       },
       {
-        "title": "Dürüm",
-        "titleImage": "../img/dueruem-title.png",
-        "subtitle": "Frisch gerolltes Yufka-Fladenbrot mit saftigem Fleisch, frischem Salat und hausgemachter Sauce.",
-        "note": "Mehr Geschmack\nzum Mitnehmen!",
-        "image": "../img/dueruem-cut.png",
         "head": "Größe",
+        "titleImage": "../img/dueruem-title.png",
+        "codesSteak": "f",
+        "note": "Mehr Geschmack\nzum Mitnehmen!",
+        "codesMix": "8,9,11,12,a,c,f,j",
+        "subtitle": "Frisch gerolltes Yufka-Fladenbrot mit saftigem Fleisch, frischem Salat und hausgemachter Sauce.",
+        "title": "Dürüm",
         "rows": [
-          { "label": "M", "sub": "160 g", "haehnchen": "9,90 €", "steak": "12,50 €", "mix": "11,50 €" },
-          { "label": "L", "sub": "200 g", "haehnchen": "12,90 €", "steak": "14,90 €", "mix": "13,90 €" },
-          { "label": "XL", "sub": "250 g", "haehnchen": "13,50 €", "steak": "16,90 €", "mix": "15,50 €" }
+          {
+            "label": "M",
+            "sub": "160 g",
+            "haehnchen": "9,90 €",
+            "steak": "12,50 €",
+            "mix": "11,50 €"
+          },
+          {
+            "label": "L",
+            "sub": "200 g",
+            "haehnchen": "12,90 €",
+            "steak": "14,90 €",
+            "mix": "13,90 €"
+          },
+          {
+            "label": "XL",
+            "sub": "250 g",
+            "haehnchen": "13,50 €",
+            "steak": "16,90 €",
+            "mix": "15,50 €"
+          }
         ],
         "codesHaehnchen": "8,9,11,12,a,c,f,j",
-        "codesSteak": "f",
-        "codesMix": "8,9,11,12,a,c,f,j"
+        "image": "../img/dueruem-cut.png"
       },
       {
         "title": "Box",
@@ -46,41 +86,84 @@
         "image": "../img/box-cut.png",
         "portion": "Nur Größe M · 130 g",
         "tiles": [
-          { "label": "Hähnchen", "price": "9,90 €", "codes": "8,9,11,12,a,c,f,j" },
-          { "label": "Premium Beef", "price": "12,00 €", "codes": "f" },
-          { "label": "Fleisch-Mix", "price": "11,00 €", "mix": true, "codes": "8,9,11,12,a,c,f,j" }
+          {
+            "label": "Hähnchen",
+            "price": "9,90 €",
+            "codes": "8,9,11,12,a,c,f,j"
+          },
+          {
+            "label": "Premium Beef",
+            "price": "12,00 €",
+            "codes": "f"
+          },
+          {
+            "label": "Fleisch-Mix",
+            "price": "11,00 €",
+            "mix": true,
+            "codes": "8,9,11,12,a,c,f,j"
+          }
         ]
       },
       {
-        "title": "Teller",
-        "titleImage": "../img/teller-title.png",
-        "subtitle": "Fleisch vom Spieß mit Pommes oder Reis, frischem Salat und hausgemachter Sauce.",
-        "note": "Genuss auf\ndem Teller!",
-        "image": "../img/teller-cut.png",
         "head": "Größe",
+        "titleImage": "../img/teller-title.png",
+        "codesSteak": "f",
+        "note": "Genuss auf\ndem Teller!",
+        "codesMix": "8,9,11,12,a,c,f,j",
+        "subtitle": "Fleisch vom Spieß mit Pommes oder Reis, frischem Salat und hausgemachter Sauce.",
+        "title": "Teller",
         "rows": [
-          { "label": "M", "sub": "210 g", "haehnchen": "13,50 €", "steak": "16,50 €", "mix": "15,00 €" },
-          { "label": "XL", "sub": "260 g", "haehnchen": "15,50 €", "steak": "19,00 €", "mix": "17,50 €" }
+          {
+            "label": "M",
+            "sub": "210 g",
+            "haehnchen": "13,50 €",
+            "steak": "16,50 €",
+            "mix": "15,00 €"
+          },
+          {
+            "label": "XL",
+            "sub": "260 g",
+            "haehnchen": "15,50 €",
+            "steak": "19,00 €",
+            "mix": "17,50 €"
+          }
         ],
         "codesHaehnchen": "8,9,11,12,a,c,f,j",
-        "codesSteak": "f",
-        "codesMix": "8,9,11,12,a,c,f,j"
+        "image": "../img/teller-cut.png"
       },
       {
-        "title": "Rollo",
-        "subtitle": "Im Ofen knusprig gebackenes Yufka-Fladenbrot mit Fleisch, frischem Salat und hausgemachter Sauce.",
-        "note": "Frisch aus\ndem Ofen!",
-        "titleImage": "../img/rollo-title.png",
-        "image": "../img/rollo-cut.png",
         "head": "Größe",
+        "titleImage": "../img/rollo-title.png",
+        "codesSteak": "f",
+        "note": "Frisch aus\ndem Ofen!",
+        "codesMix": "8,9,11,12,a,c,f,j",
+        "subtitle": "Im Ofen knusprig gebackenes Yufka-Fladenbrot mit Fleisch, frischem Salat und hausgemachter Sauce.",
+        "title": "Rollo",
         "rows": [
-          { "label": "M", "sub": "160 g", "haehnchen": "~10,50 €", "steak": "13,50 €", "mix": "12,00 €" },
-          { "label": "L", "sub": "200 g", "haehnchen": "~13,50 €", "steak": "15,90 €", "mix": "14,90 €" },
-          { "label": "XL", "sub": "250 g", "haehnchen": "~14,50 €", "steak": "17,90 €", "mix": "16,50 €" }
+          {
+            "label": "M",
+            "sub": "160 g",
+            "haehnchen": "10,50 €",
+            "steak": "13,50 €",
+            "mix": "12,00 €"
+          },
+          {
+            "label": "L",
+            "sub": "200 g",
+            "haehnchen": "13,50 €",
+            "steak": "15,90 €",
+            "mix": "14,90 €"
+          },
+          {
+            "label": "XL",
+            "sub": "250 g",
+            "haehnchen": "14,50 €",
+            "steak": "17,90 €",
+            "mix": "16,50 €"
+          }
         ],
         "codesHaehnchen": "8,9,11,12,a,c,f,j",
-        "codesSteak": "f",
-        "codesMix": "8,9,11,12,a,c,f,j"
+        "image": "../img/rollo-cut.png"
       },
       {
         "title": "Türkische Pizza",
@@ -89,9 +172,24 @@
         "titleImage": "../img/pizza-title.png",
         "image": "../img/pizza-cut.png",
         "tiles": [
-          { "label": "Ohne Beilage", "price": "4,50 €", "kind": "plain", "codes": "a" },
-          { "label": "Mit Salat & Sauce", "price": "8,00 €", "kind": "salad", "codes": "a" },
-          { "label": "Mit Fleisch, Salat & Sauce", "price": "12,50 €", "kind": "steak", "codes": "8,9,11,12,a,c,f,j" }
+          {
+            "label": "Ohne Beilage",
+            "price": "4,50 €",
+            "kind": "plain",
+            "codes": "a"
+          },
+          {
+            "label": "Mit Salat & Sauce",
+            "price": "8,00 €",
+            "kind": "salad",
+            "codes": "a"
+          },
+          {
+            "label": "Mit Fleisch, Salat & Sauce",
+            "price": "12,50 €",
+            "kind": "steak",
+            "codes": "8,9,11,12,a,c,f,j"
+          }
         ]
       }
     ],
@@ -107,8 +205,16 @@
         "color": "gruen",
         "subtitle": "Ohne Fleisch für Unsere Vegetarischen Freunde",
         "list": [
-          { "name": "Veggie Pita", "price": "6,90 €", "codes": "a,f" },
-          { "name": "Dürüm Vegetarisch", "price": "7,90 €", "codes": "a,f" }
+          {
+            "name": "Veggie Pita",
+            "price": "6,90 €",
+            "codes": "a,f"
+          },
+          {
+            "name": "Dürüm Vegetarisch",
+            "price": "7,90 €",
+            "codes": "a,f"
+          }
         ]
       },
       {
@@ -116,10 +222,26 @@
         "color": "gruen",
         "subtitle": "Vegan · Knusprig paniert",
         "list": [
-          { "name": "Pita", "price": "9,50 €", "codes": "a,n" },
-          { "name": "Dürüm", "price": "10,90 €", "codes": "a,n" },
-          { "name": "Teller", "price": "12,90 €", "codes": "a,n" },
-          { "name": "Box", "price": "10,00 €", "codes": "a,n" }
+          {
+            "name": "Pita",
+            "price": "9,50 €",
+            "codes": "a,n"
+          },
+          {
+            "name": "Dürüm",
+            "price": "10,90 €",
+            "codes": "a,n"
+          },
+          {
+            "name": "Teller",
+            "price": "12,90 €",
+            "codes": "a,n"
+          },
+          {
+            "name": "Box",
+            "price": "10,00 €",
+            "codes": "a,n"
+          }
         ]
       },
       {
@@ -127,11 +249,41 @@
         "color": "orange",
         "subtitle": "32 cm · Ofenfrisch",
         "gallery": [
-          { "name": "Margherita", "price": "10,00 €", "image": "../img/pizza-margherita.png", "kind": "plain", "codes": "a,f" },
-          { "name": "Tonno", "price": "11,50 €", "image": "../img/pizza-tonno.png", "kind": "is-mix", "codes": "a,d,f" },
-          { "name": "Sucuk", "price": "11,50 €", "image": "../img/pizza-sucuk.png", "kind": "haehnchen", "codes": "1,4,a,f" },
-          { "name": "Premium Beef", "price": "12,50 €", "image": "../img/pizza-steak.png", "kind": "steak", "codes": "a,f" },
-          { "name": "Chicken", "price": "12,00 €", "image": "../img/pizza-chicken.png", "kind": "salad", "codes": "8,9,11,12,a,c,f,j" }
+          {
+            "name": "Margherita",
+            "price": "10,00 €",
+            "image": "../img/pizza-margherita.png",
+            "kind": "plain",
+            "codes": "a,f"
+          },
+          {
+            "name": "Tonno",
+            "price": "11,50 €",
+            "image": "../img/pizza-tonno.png",
+            "kind": "is-mix",
+            "codes": "a,d,f"
+          },
+          {
+            "name": "Sucuk",
+            "price": "11,50 €",
+            "image": "../img/pizza-sucuk.png",
+            "kind": "haehnchen",
+            "codes": "1,4,a,f"
+          },
+          {
+            "name": "Premium Beef",
+            "price": "12,50 €",
+            "image": "../img/pizza-steak.png",
+            "kind": "steak",
+            "codes": "a,f"
+          },
+          {
+            "name": "Chicken",
+            "price": "12,00 €",
+            "image": "../img/pizza-chicken.png",
+            "kind": "salad",
+            "codes": "8,9,11,12,a,c,f,j"
+          }
         ]
       },
       {
@@ -139,11 +291,31 @@
         "color": "gold",
         "subtitle": "Goldbraun frittierte Falafel oder knuspriger Halloumi mit frischem Salat und hausgemachter Sauce.",
         "list": [
-          { "name": "Falafel o. Halloumi Pita", "price": "8,50 €", "codes": "a,f" },
-          { "name": "Falafel o. Halloumi Box", "price": "9,00 €", "codes": "a,f" },
-          { "name": "Dürüm Falafel o. Halloumi", "price": "9,50 €", "codes": "a,f" },
-          { "name": "Rollo Falafel o. Halloumi", "price": "10,50 €", "codes": "a,f" },
-          { "name": "Falafel o. Halloumi Teller", "price": "11,90 €", "codes": "a,f" }
+          {
+            "name": "Falafel o. Halloumi Pita",
+            "price": "8,50 €",
+            "codes": "a,f"
+          },
+          {
+            "name": "Falafel o. Halloumi Box",
+            "price": "9,00 €",
+            "codes": "a,f"
+          },
+          {
+            "name": "Dürüm Falafel o. Halloumi",
+            "price": "9,50 €",
+            "codes": "a,f"
+          },
+          {
+            "name": "Rollo Falafel o. Halloumi",
+            "price": "10,50 €",
+            "codes": "a,f"
+          },
+          {
+            "name": "Falafel o. Halloumi Teller",
+            "price": "11,90 €",
+            "codes": "a,f"
+          }
         ]
       },
       {
@@ -151,18 +323,54 @@
         "color": "braun",
         "subtitle": "Für den Extra Hunger",
         "list": [
-          { "name": "Pommes", "price": "3,50 €" },
-          { "name": "Gewürzreis", "price": "4,00 €" },
-          { "name": "Ketchup / Mayo", "price": "0,50 €", "codes": "1,c,k" },
-          { "name": "Brot", "price": "1,00 €", "codes": "a" },
-          { "name": "Sauce (Extra)", "price": "2,00 €" }
+          {
+            "name": "Pommes",
+            "price": "3,50 €"
+          },
+          {
+            "name": "Gewürzreis",
+            "price": "4,00 €"
+          },
+          {
+            "name": "Ketchup / Mayo",
+            "price": "0,50 €",
+            "codes": "1,c,k"
+          },
+          {
+            "name": "Brot",
+            "price": "1,00 €",
+            "codes": "a"
+          },
+          {
+            "name": "Sauce (Extra)",
+            "price": "2,00 €"
+          }
         ],
         "sauces": [
-          { "name": "Kräuter", "image": "../img/sauce-kraeuter.png", "codes": "c,f" },
-          { "name": "Scharf", "image": "../img/sauce-scharf.png" },
-          { "name": "Avocado", "image": "../img/sauce-avocado.png", "codes": "c,f" },
-          { "name": "Cocktail", "image": "../img/sauce-cocktail.png", "codes": "c,k" },
-          { "name": "Tzatziki", "image": "../img/sauce-tzatziki.png", "codes": "f" }
+          {
+            "name": "Kräuter",
+            "image": "../img/sauce-kraeuter.png",
+            "codes": "c,f"
+          },
+          {
+            "name": "Scharf",
+            "image": "../img/sauce-scharf.png"
+          },
+          {
+            "name": "Avocado",
+            "image": "../img/sauce-avocado.png",
+            "codes": "c,f"
+          },
+          {
+            "name": "Cocktail",
+            "image": "../img/sauce-cocktail.png",
+            "codes": "c,k"
+          },
+          {
+            "name": "Tzatziki",
+            "image": "../img/sauce-tzatziki.png",
+            "codes": "f"
+          }
         ]
       },
       {
@@ -170,9 +378,20 @@
         "color": "petrol",
         "subtitle": "Eiskalt serviert",
         "list": [
-          { "name": "Softdrinks 0,33 l (Cola, Fanta, Fritz, Field No. 7)", "price": "3,50 €", "codes": "4,6,7,11,12" },
-          { "name": "Wasser 0,5 l", "price": "2,50 €" },
-          { "name": "Ayran 0,25 l", "price": "2,50 €", "codes": "f" }
+          {
+            "name": "Softdrinks 0,33 l (Cola, Fanta, Fritz, Field No. 7)",
+            "price": "3,50 €",
+            "codes": "4,6,7,11,12"
+          },
+          {
+            "name": "Wasser 0,5 l",
+            "price": "2,50 €"
+          },
+          {
+            "name": "Ayran 0,25 l",
+            "price": "2,50 €",
+            "codes": "f"
+          }
         ]
       }
     ],
@@ -181,42 +400,141 @@
       "title": "Angebot des Monats",
       "note": "Jeden Monat neue Angebote",
       "items": [
-        { "name": "Döner Pita", "desc": "Vegetarisch / Hähnchen / Premium Beef", "image": "../img/doener-cut.png", "price": "7,90 €", "offerPrice": "6,50 €", "codes": "8,9,11,12,a,c,f,j" },
-        { "name": "Dürüm", "desc": "Vegetarisch / Hähnchen / Premium Beef", "image": "../img/dueruem-cut.png", "price": "9,90 €", "offerPrice": "7,90 €", "codes": "8,9,11,12,a,c,f,j" },
-        { "name": "Döner Box", "desc": "Vegetarisch / Hähnchen / Premium Beef", "image": "../img/box-cut.png", "price": "9,90 €", "offerPrice": "6,50 €", "codes": "8,9,11,12,a,c,f,j" }
+        {
+          "name": "Döner Pita",
+          "desc": "Vegetarisch / Hähnchen / Premium Beef",
+          "image": "../img/doener-cut.png",
+          "price": "7,90 €",
+          "offerPrice": "6,50 €",
+          "codes": "8,9,11,12,a,c,f,j"
+        },
+        {
+          "name": "Dürüm",
+          "desc": "Vegetarisch / Hähnchen / Premium Beef",
+          "image": "../img/dueruem-cut.png",
+          "price": "9,90 €",
+          "offerPrice": "7,90 €",
+          "codes": "8,9,11,12,a,c,f,j"
+        },
+        {
+          "name": "Döner Box",
+          "desc": "Vegetarisch / Hähnchen / Premium Beef",
+          "image": "../img/box-cut.png",
+          "price": "9,90 €",
+          "offerPrice": "6,50 €",
+          "codes": "8,9,11,12,a,c,f,j"
+        }
       ]
     },
     "info": {
       "title": "Kennzeichnung",
       "additives": [
-        { "n": "1", "text": "Mit Konservierungsstoffen" },
-        { "n": "2", "text": "Chininhaltig" },
-        { "n": "3", "text": "Mit Phosphat" },
-        { "n": "4", "text": "Mit Antioxidationsmittel" },
-        { "n": "5", "text": "Geschwefelt" },
-        { "n": "6", "text": "Koffeinhaltig" },
-        { "n": "7", "text": "Mit Farbstoff" },
-        { "n": "8", "text": "Mit Süßungsmittel" },
-        { "n": "9", "text": "Mit Geschmacksverstärker" },
-        { "n": "10", "text": "Geschwärzt" },
-        { "n": "11", "text": "Stabilisatoren" },
-        { "n": "12", "text": "Mit Säuerungsmittel" }
+        {
+          "n": "1",
+          "text": "Mit Konservierungsstoffen"
+        },
+        {
+          "n": "2",
+          "text": "Chininhaltig"
+        },
+        {
+          "n": "3",
+          "text": "Mit Phosphat"
+        },
+        {
+          "n": "4",
+          "text": "Mit Antioxidationsmittel"
+        },
+        {
+          "n": "5",
+          "text": "Geschwefelt"
+        },
+        {
+          "n": "6",
+          "text": "Koffeinhaltig"
+        },
+        {
+          "n": "7",
+          "text": "Mit Farbstoff"
+        },
+        {
+          "n": "8",
+          "text": "Mit Süßungsmittel"
+        },
+        {
+          "n": "9",
+          "text": "Mit Geschmacksverstärker"
+        },
+        {
+          "n": "10",
+          "text": "Geschwärzt"
+        },
+        {
+          "n": "11",
+          "text": "Stabilisatoren"
+        },
+        {
+          "n": "12",
+          "text": "Mit Säuerungsmittel"
+        }
       ],
       "allergens": [
-        { "n": "a", "text": "Glutenhaltiges Getreide (Weizen)" },
-        { "n": "b", "text": "Krebstiere" },
-        { "n": "c", "text": "Eier" },
-        { "n": "d", "text": "Fisch" },
-        { "n": "e", "text": "Erdnüsse" },
-        { "n": "f", "text": "Milch und Laktose" },
-        { "n": "g", "text": "Schalenfrüchte (Nüsse)" },
-        { "n": "h", "text": "Lupine" },
-        { "n": "i", "text": "Weichtiere" },
-        { "n": "j", "text": "Sellerie" },
-        { "n": "k", "text": "Senf" },
-        { "n": "l", "text": "Sesamsamen" },
-        { "n": "m", "text": "Schwefeldioxid und Sulphite" },
-        { "n": "n", "text": "Soja" }
+        {
+          "n": "a",
+          "text": "Glutenhaltiges Getreide (Weizen)"
+        },
+        {
+          "n": "b",
+          "text": "Krebstiere"
+        },
+        {
+          "n": "c",
+          "text": "Eier"
+        },
+        {
+          "n": "d",
+          "text": "Fisch"
+        },
+        {
+          "n": "e",
+          "text": "Erdnüsse"
+        },
+        {
+          "n": "f",
+          "text": "Milch und Laktose"
+        },
+        {
+          "n": "g",
+          "text": "Schalenfrüchte (Nüsse)"
+        },
+        {
+          "n": "h",
+          "text": "Lupine"
+        },
+        {
+          "n": "i",
+          "text": "Weichtiere"
+        },
+        {
+          "n": "j",
+          "text": "Sellerie"
+        },
+        {
+          "n": "k",
+          "text": "Senf"
+        },
+        {
+          "n": "l",
+          "text": "Sesamsamen"
+        },
+        {
+          "n": "m",
+          "text": "Schwefeldioxid und Sulphite"
+        },
+        {
+          "n": "n",
+          "text": "Soja"
+        }
       ]
     },
     "foot": [
