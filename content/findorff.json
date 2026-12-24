@@ -70,7 +70,7 @@
           {
             "label": "XL",
             "sub": "250 g",
-            "haehnchen": "13,50 €",
+            "haehnchen": "14,50 €",
             "steak": "16,90 €",
             "mix": "15,50 €"
           }
@@ -143,14 +143,14 @@
           {
             "label": "M",
             "sub": "160 g",
-            "haehnchen": "10,50 €",
+            "haehnchen": "10,90 €",
             "steak": "13,50 €",
             "mix": "12,00 €"
           },
           {
             "label": "L",
             "sub": "200 g",
-            "haehnchen": "13,50 €",
+            "haehnchen": "13,90 €",
             "steak": "15,90 €",
             "mix": "14,90 €"
           },
@@ -180,7 +180,7 @@
           },
           {
             "label": "Mit Salat & Sauce",
-            "price": "8,00 €",
+            "price": "7,90 €",
             "kind": "salad",
             "codes": "a"
           },
@@ -329,7 +329,7 @@
           },
           {
             "name": "Gewürzreis",
-            "price": "4,00 €"
+            "price": "3,50 €"
           },
           {
             "name": "Ketchup / Mayo",
