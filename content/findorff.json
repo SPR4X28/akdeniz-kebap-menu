@@ -41,7 +41,7 @@
             "mix": "13,50 €"
           }
         ],
-        "codesHaehnchen": "8,9,11,12,a,c,f,j",
+        "codesHaehnchen": "7,8,9,11,12,a,c,f,j",
         "image": "../img/doener-cut.png"
       },
       {
@@ -75,7 +75,7 @@
             "mix": "15,50 €"
           }
         ],
-        "codesHaehnchen": "8,9,11,12,a,c,f,j",
+        "codesHaehnchen": "7,8,9,11,12,a,c,f,j",
         "image": "../img/dueruem-cut.png"
       },
       {
@@ -89,7 +89,7 @@
           {
             "label": "Hähnchen",
             "price": "9,90 €",
-            "codes": "8,9,11,12,a,c,f,j"
+            "codes": "7,8,9,11,12,a,c,f,j"
           },
           {
             "label": "Premium Beef",
@@ -121,14 +121,14 @@
             "mix": "15,00 €"
           },
           {
-            "label": "XL",
+            "label": "L",
             "sub": "260 g",
             "haehnchen": "15,50 €",
             "steak": "19,00 €",
             "mix": "17,50 €"
           }
         ],
-        "codesHaehnchen": "8,9,11,12,a,c,f,j",
+        "codesHaehnchen": "7,8,9,11,12,a,c,f,j",
         "image": "../img/teller-cut.png"
       },
       {
@@ -162,7 +162,7 @@
             "mix": "16,50 €"
           }
         ],
-        "codesHaehnchen": "8,9,11,12,a,c,f,j",
+        "codesHaehnchen": "7,8,9,11,12,a,c,f,j",
         "image": "../img/rollo-cut.png"
       },
       {
@@ -188,7 +188,7 @@
             "label": "Mit Fleisch, Salat & Sauce",
             "price": "12,50 €",
             "kind": "steak",
-            "codes": "8,9,11,12,a,c,f,j"
+            "codes": "8,9,11,12,a,c,f,j,k"
           }
         ]
       }
@@ -208,12 +208,12 @@
           {
             "name": "Veggie Pita",
             "price": "6,90 €",
-            "codes": "a,f"
+            "codes": "8,9,a,f,j,k"
           },
           {
             "name": "Dürüm Vegetarisch",
             "price": "7,90 €",
-            "codes": "a,f"
+            "codes": "8,9,a,f,j,k"
           }
         ]
       },
@@ -294,17 +294,17 @@
           {
             "name": "Falafel o. Halloumi Pita",
             "price": "8,50 €",
-            "codes": "a,f"
+            "codes": "8,9,a,f,j,k"
           },
           {
             "name": "Falafel o. Halloumi Box",
             "price": "9,00 €",
-            "codes": "a,f"
+            "codes": "8,9,a,f,j,k"
           },
           {
             "name": "Dürüm Falafel o. Halloumi",
             "price": "9,50 €",
-            "codes": "a,f"
+            "codes": "8,9,a,f,j,k"
           },
           {
             "name": "Rollo Falafel o. Halloumi",
@@ -314,7 +314,7 @@
           {
             "name": "Falafel o. Halloumi Teller",
             "price": "11,90 €",
-            "codes": "a,f"
+            "codes": "8,9,a,f,j,k"
           }
         ]
       },
