@@ -13,7 +13,7 @@
       {
         "head": "Größe",
         "titleImage": "../img/doener-title.png",
-        "codesSteak": "f",
+        "codesSteak": "a,f",
         "note": "Immer eine\ngute Wahl!",
         "codesMix": "8,9,11,12,a,c,f,j",
         "subtitle": "Knuspriges Pitabrot, gefüllt mit saftigem Fleisch, frischem Salat und hausgemachter Sauce.",
@@ -47,7 +47,7 @@
       {
         "head": "Größe",
         "titleImage": "../img/dueruem-title.png",
-        "codesSteak": "f",
+        "codesSteak": "a,f",
         "note": "Mehr Geschmack\nzum Mitnehmen!",
         "codesMix": "8,9,11,12,a,c,f,j",
         "subtitle": "Frisch gerolltes Yufka-Fladenbrot mit saftigem Fleisch, frischem Salat und hausgemachter Sauce.",
@@ -94,7 +94,7 @@
           {
             "label": "Premium Beef",
             "price": "12,00 €",
-            "codes": "f"
+            "codes": "a,f"
           },
           {
             "label": "Fleisch-Mix",
@@ -107,7 +107,7 @@
       {
         "head": "Größe",
         "titleImage": "../img/teller-title.png",
-        "codesSteak": "f",
+        "codesSteak": "a,f",
         "note": "Genuss auf\ndem Teller!",
         "codesMix": "8,9,11,12,a,c,f,j",
         "subtitle": "Fleisch vom Spieß mit Pommes oder Reis, frischem Salat und hausgemachter Sauce.",
@@ -134,7 +134,7 @@
       {
         "head": "Größe",
         "titleImage": "../img/rollo-title.png",
-        "codesSteak": "f",
+        "codesSteak": "a,f",
         "note": "Frisch aus\ndem Ofen!",
         "codesMix": "8,9,11,12,a,c,f,j",
         "subtitle": "Im Ofen knusprig gebackenes Yufka-Fladenbrot mit Fleisch, frischem Salat und hausgemachter Sauce.",
@@ -176,13 +176,13 @@
             "label": "Ohne Beilage",
             "price": "4,50 €",
             "kind": "plain",
-            "codes": "a"
+            "codes": "a,f"
           },
           {
             "label": "Mit Salat & Sauce",
             "price": "7,90 €",
             "kind": "salad",
-            "codes": "a"
+            "codes": "a,f"
           },
           {
             "label": "Mit Fleisch, Salat & Sauce",
