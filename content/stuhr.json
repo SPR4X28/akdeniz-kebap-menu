@@ -15,7 +15,7 @@
         "titleImage": "../img/doener-title.png",
         "codesSteak": "a,f",
         "note": "Immer eine\ngute Wahl!",
-        "codesMix": "8,9,11,12,a,c,f,j",
+        "codesMix": "7,8,9,11,12,a,c,f,j",
         "subtitle": "Knuspriges Pitabrot, gefüllt mit saftigem Fleisch, frischem Salat und hausgemachter Sauce.",
         "title": "Döner Pita",
         "rows": [
@@ -49,7 +49,7 @@
         "titleImage": "../img/dueruem-title.png",
         "codesSteak": "a,f",
         "note": "Mehr Geschmack\nzum Mitnehmen!",
-        "codesMix": "8,9,11,12,a,c,f,j",
+        "codesMix": "7,8,9,11,12,a,c,f,j",
         "subtitle": "Frisch gerolltes Yufka-Fladenbrot mit saftigem Fleisch, frischem Salat und hausgemachter Sauce.",
         "title": "Dürüm",
         "rows": [
@@ -100,7 +100,7 @@
             "label": "Fleisch-Mix",
             "price": "11,00 €",
             "mix": true,
-            "codes": "8,9,11,12,a,c,f,j"
+            "codes": "7,8,9,11,12,a,c,f,j"
           }
         ]
       },
@@ -109,7 +109,7 @@
         "titleImage": "../img/teller-title.png",
         "codesSteak": "a,f",
         "note": "Genuss auf\ndem Teller!",
-        "codesMix": "8,9,11,12,a,c,f,j",
+        "codesMix": "7,8,9,11,12,a,c,f,j",
         "subtitle": "Fleisch vom Spieß mit Pommes oder Reis, frischem Salat und hausgemachter Sauce.",
         "title": "Teller",
         "rows": [
