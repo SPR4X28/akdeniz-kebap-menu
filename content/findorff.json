@@ -14,7 +14,7 @@
         "head": "Größe",
         "titleImage": "../img/doener-title.png",
         "codesSteak": "a,f",
-        "note": "Immer eine\ngute Wahl!",
+        "note": "Jetzt im Angebot!",
         "codesMix": "7,8,9,11,12,a,c,f,j",
         "subtitle": "Knuspriges Pitabrot, gefüllt mit saftigem Fleisch, frischem Salat und hausgemachter Sauce.",
         "title": "Döner Pita",
@@ -22,23 +22,23 @@
           {
             "label": "M",
             "sub": "130 g",
-            "haehnchen": "7,90 €",
-            "steak": "11,00 €",
+            "haehnchen": "6,90 €",
+            "steak": "9,90 €",
             "mix": "9,50 €"
           },
           {
             "label": "L",
             "sub": "180 g",
-            "haehnchen": "9,90 €",
-            "steak": "13,50 €",
-            "mix": "11,90 €"
+            "haehnchen": "8,90 €",
+            "steak": "12,40 €",
+            "mix": "10,90 €"
           },
           {
             "label": "XL",
             "sub": "230 g",
-            "haehnchen": "11,50 €",
-            "steak": "15,50 €",
-            "mix": "13,50 €"
+            "haehnchen": "10,50 €",
+            "steak": "14,40 €",
+            "mix": "12,50 €"
           }
         ],
         "codesHaehnchen": "7,8,9,11,12,a,c,f,j",
@@ -196,7 +196,21 @@
     "foot": [
       "Alle Gerichte frisch zubereitet · Hähnchen, Premium Beef oder Fleisch-Mix zur Wahl · Zusatzstoffe & Allergene: Legende auf Seite 2",
       "Alle Preise in Euro, inkl. MwSt."
-    ]
+    ],
+    "menu": {
+      "offers": [
+        {
+          "icon": "cola",
+          "price": "5,50"
+        },
+        {
+          "icon": "ayran",
+          "price": "4,50"
+        }
+      ],
+      "title": "Mach`s zum Menü",
+      "text": "Unser Spar-Tipp: Gültig für alle Gerichte, ausgenommen Döner-Teller, Döner-Boxen sowie Teller- und Boxgerichte mit Crunchy Chicken, Falafel oder Halloumi."
+    }
   },
   "seite2": {
     "cards": [
@@ -293,7 +307,7 @@
         "list": [
           {
             "name": "Falafel o. Halloumi Pita",
-            "price": "8,50 €",
+            "price": "7,50 €",
             "codes": "8,9,a,f,j,k"
           },
           {
@@ -398,33 +412,34 @@
     "lunch": {
       "show": true,
       "title": "Angebot des Monats",
-      "note": "Jeden Monat neue Angebote",
+      "note": "Deine Lieblings-Pita günstiger – in jeder Größe!",
       "items": [
         {
-          "name": "Döner Pita",
-          "desc": "Vegetarisch / Hähnchen / Premium Beef",
-          "image": "../img/doener-cut.png",
-          "price": "7,90 €",
-          "offerPrice": "6,50 €",
-          "codes": "8,9,11,12,a,c,f,j"
+          "name": "Hähnchen-Pita",
+          "desc": "Mit Hähnchenfleisch, Salat & Sauce.",
+          "image": "img/angebot-pita-haehnchen.png",
+          "offerPrice": "ab 6,90 €",
+          "codes": "7,8,9,11,12,a,c,f,j",
+          "price": "7,90 €"
         },
         {
-          "name": "Dürüm",
-          "desc": "Vegetarisch / Hähnchen / Premium Beef",
-          "image": "../img/dueruem-cut.png",
-          "price": "9,90 €",
-          "offerPrice": "7,90 €",
-          "codes": "8,9,11,12,a,c,f,j"
+          "name": "Premium-Beef-Pita",
+          "desc": "Mit Premium Beef, Salat & Sauce.",
+          "image": "img/doener-cut.png",
+          "offerPrice": "ab 9,90 €",
+          "codes": "7,8,9,11,12,a,c,f,j",
+          "price": "11,00 €"
         },
         {
-          "name": "Döner Box",
-          "desc": "Vegetarisch / Hähnchen / Premium Beef",
-          "image": "../img/box-cut.png",
-          "price": "9,90 €",
-          "offerPrice": "6,50 €",
-          "codes": "8,9,11,12,a,c,f,j"
+          "name": "Falafel o. Halloumi Pita",
+          "desc": "Mit Falafel oder Halloumi, Salat & Sauce",
+          "image": "img/angebot-pita-falafel-halloumi.png",
+          "offerPrice": "7,50 €",
+          "codes": "8,9,a,f,j,k",
+          "price": "8,50 €"
         }
-      ]
+      ],
+      "time": "26.12. – 31.01."
     },
     "info": {
       "title": "Kennzeichnung",
