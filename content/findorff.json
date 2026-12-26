@@ -23,22 +23,22 @@
             "label": "M",
             "sub": "130 g",
             "haehnchen": "6,90 €",
-            "steak": "9,90 €",
-            "mix": "8,50 €"
+            "steak": "8,90 €",
+            "mix": "7,50 €"
           },
           {
             "label": "L",
             "sub": "180 g",
             "haehnchen": "8,90 €",
-            "steak": "12,40 €",
-            "mix": "10,90 €"
+            "steak": "11,40 €",
+            "mix": "9,90 €"
           },
           {
             "label": "XL",
             "sub": "230 g",
             "haehnchen": "10,50 €",
-            "steak": "14,40 €",
-            "mix": "12,50 €"
+            "steak": "13,40 €",
+            "mix": "11,50 €"
           }
         ],
         "codesHaehnchen": "7,8,9,11,12,a,c,f,j",
@@ -230,33 +230,6 @@
             "name": "Dürüm Vegetarisch",
             "price": "7,90 €",
             "codes": "8,9,a,f,j,k"
-          }
-        ]
-      },
-      {
-        "title": "Crunchy Chicken Vegan",
-        "color": "gruen",
-        "subtitle": "Vegan · Knusprig paniert",
-        "list": [
-          {
-            "name": "Pita",
-            "price": "9,50 €",
-            "codes": "a,n"
-          },
-          {
-            "name": "Dürüm",
-            "price": "10,90 €",
-            "codes": "a,n"
-          },
-          {
-            "name": "Teller",
-            "price": "12,90 €",
-            "codes": "a,n"
-          },
-          {
-            "name": "Box",
-            "price": "10,00 €",
-            "codes": "a,n"
           }
         ]
       },
