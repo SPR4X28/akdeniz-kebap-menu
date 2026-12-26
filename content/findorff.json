@@ -201,11 +201,13 @@
       "offers": [
         {
           "icon": "cola",
-          "price": "5,50"
+          "price": "5,50",
+          "label": "+ Pommes & Softdrink 0,33l"
         },
         {
           "icon": "ayran",
-          "price": "4,50"
+          "price": "4,50",
+          "label": "+ Pommes & Ayran/Wasser"
         }
       ],
       "title": "Mach`s zum Menü",
@@ -342,13 +344,13 @@
             "price": "3,50 €"
           },
           {
-            "name": "Gewürzreis",
-            "price": "3,50 €"
-          },
-          {
             "name": "Ketchup / Mayo",
             "price": "0,50 €",
             "codes": "1,c,k"
+          },
+          {
+            "name": "Reis",
+            "price": "3,50 €"
           },
           {
             "name": "Brot",
@@ -357,7 +359,7 @@
           },
           {
             "name": "Sauce (Extra)",
-            "price": "2,00 €"
+            "price": "1,50 €"
           }
         ],
         "sauces": [
@@ -378,7 +380,7 @@
           {
             "name": "Cocktail",
             "image": "../img/sauce-cocktail.png",
-            "codes": "c,k"
+            "codes": "c,f,k"
           },
           {
             "name": "Tzatziki",
@@ -393,20 +395,30 @@
         "subtitle": "Eiskalt serviert",
         "list": [
           {
-            "name": "Softdrinks 0,33 l (Cola, Fanta, Fritz, Field No. 7)",
+            "name": "Coca Cola, Coca Cola Zero, Sprite, Fanta, Fanta Exotic, Mezzo Mix 0,33l",
             "price": "3,50 €",
             "codes": "4,6,7,11,12"
           },
           {
-            "name": "Wasser 0,5 l",
-            "price": "2,50 €"
+            "name": "Field No. 7 Cherry, Peach, Peach Zero, Sparkling Zitrone, Litschi, Pineapple Mango 0,33l",
+            "price": "3,50 €",
+            "codes": "4,6,7,11,12"
+          },
+          {
+            "name": " Uludag Gazoz",
+            "price": "3,50 €"
           },
           {
             "name": "Ayran 0,25 l",
             "price": "2,50 €",
             "codes": "f"
+          },
+          {
+            "name": "Wasser 0,5 l",
+            "price": "2,50 €"
           }
-        ]
+        ],
+        "sauces": []
       }
     ],
     "lunch": {
